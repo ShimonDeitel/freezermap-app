@@ -1,0 +1,27 @@
+{
+  "identifier": "SK_CONFIG",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "PRO1",
+      "localizations": [
+        {
+          "description": "Unlimited items, freezer-burn countdown alerts, and multi-freezer support",
+          "displayName": "Freezer Map Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.shimondeitel.freezermap.pro",
+      "referenceName": "Freezer Map Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
